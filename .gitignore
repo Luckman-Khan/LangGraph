@@ -1,0 +1,30 @@
+# --- Security (Crucial) ---
+.env
+.env.local
+keys.txt
+secrets.json
+
+# --- Python & Cache ---
+__pycache__/
+*.py[cod]
+*.so
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Virtual Environments ---
+env/
+venv/
+.venv/
+anaconda3/
+
+# --- Vector Databases (Heavy Data) ---
+chroma_db/
+# If you named your persistence directory something else, add it here:
+C:\LangGraph\Agents
+stock_market_db/
+
+# --- OS System Files ---
+.DS_Store
+Thumbs.db
